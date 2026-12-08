@@ -1,2 +1,2 @@
-# Kiran-s-Life-Progress
-Personal learning and development tracker
+# My Progress 2027
+Personal development tracker. Enable GitHub Pages from main / (root). Progress is stored locally, not in GitHub. Export private backups regularly. Share reports manually with ChatGPT or Dot. Never commit personal backup files.
